@@ -1,6 +1,10 @@
-# CodeAlpha_Calculator
+# TASK 2: Build a Calculator 
 
-A calculator built with HTML, CSS and JavaScript (CodeAlpha Frontend Development, Task 2).
+- Create a basic calculator using HTML, CSS, and JavaScript. 
+- Include all arithmetic operations: +, −, ×, ÷. 
+- Design a user interface with buttons and display screen. 
+- Handle user input, clearing screen, and real-time result display. 
+- Bonus: Add keyboard support and styling enhancements. 
 
 ## Features
 - Addition, subtraction, multiplication and division
